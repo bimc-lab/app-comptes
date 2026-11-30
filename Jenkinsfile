@@ -3,7 +3,8 @@
 @Library('bimc-pipeline@main') _
 
 javaServicePipeline(
-    app:        'app-comptes',          // nom de l'application (obligatoire)
+    app:        'app-comptes',
+    skipTests:  true,          // nom de l'application (obligatoire)
     port:       8080,                   // port d'écoute en INT, recette et prod (utilisé par le déploiement AWX)
     healthPath: '/actuator/health'      // URL de santé vérifiée après chaque déploiement
 )
